@@ -10,14 +10,6 @@ This repository contains a collection of free ReactJS coding challenges designed
 | Challenge #2: React Random Quote Generator | Fetching and displaying random quotes using ReactJS                   | [Challenge Description](https://www.codevertiser.com/reactjs-challenge-3-random-quote-generator/) | [Live Demo](https://react-random-quote-application.netlify.app/) |
 | Challenge #3: CRUD Typescript Tasklist App | Perform CRUD operations in a tasklist app using React and TypeScript  | [Challenge Description](https://www.codevertiser.com/reactjs-challenge-4-crud-tasklist-app/)      | [Live Demo](https://react-tasklist.vercel.app)                   |
 
-## Who Can Use these ReactJS Coding Challenges?
-
-1. Beginner developers looking for a fun little **frontend coding challenges** to test their **ReactJS logic-building** skills
-
-2. Developers interested in building small tools that they can convert into **micro SAAS**
-
-3. Companies looking for **ReactJS hiring challenges** to assess their candidate's ReactJS coding skills
-
 ## List of Reactjs Challenges
 
 All challenges are free. I wanted the challenges to be different and designed them carefully. In each challenge, I have covered different skill sets of JavaScript and Reactjs, from the array to object, the string to regex, and Reactjs hooks.
