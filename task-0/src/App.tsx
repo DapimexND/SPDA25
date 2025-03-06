@@ -2,7 +2,7 @@ import './styles.css'
 import './variables.css'
 
 function App() {
-  return "Hello Porld!"
+  return "Hello World!"
 }
 
 export default App
