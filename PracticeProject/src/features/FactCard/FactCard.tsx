@@ -1,7 +1,18 @@
-import type { FC } from "react";
+import {type FC, useLayoutEffect, useState} from "react";
 import {Box} from "@mui/material";
+import {getRandomFact} from "../../shared/api/requests.ts";
 
 export const FactCard: FC = () => {
+  const [fact, setFact] = useState<string>();
+
+  useLayoutEffect(() => {
+    const loadFact = async () => {
+      const loadedFact = await getRandomFact();
+      setFact(loadedFact.text)
+    }
+    loadFact()
+  }, []);
+
   return <Box sx={{
     position: 'absolute',
     top: '50%',
@@ -11,8 +22,11 @@ export const FactCard: FC = () => {
     borderRadius: '12px',
     width: '570px',
     height: '70%',
-    padding: '24px'
+    padding: '24px',
+    '@media (max-width: 600px)': {
+      width: '80%'
+    }
   }}>
-    <p style={{ margin: 'auto', width: 'fit-content' }}>Карточка с новыми фактами</p>
+    <p style={{ margin: 'auto', width: 'fit-content' }}>{fact}</p>
   </Box>
 }
